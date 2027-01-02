@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:04:56.876049+00:00",
+  "updated_at": "2027-01-02T08:38:34.387182+00:00",
   "watches": {
     "citizen-cb1160-55e": {
       "name": "Citizen Collection Super Titanium CB1160-55E",
@@ -3850,6 +3850,15 @@
           "used_price": null,
           "used_merchant": "",
           "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.387028+00:00",
+          "new_price": 654.96,
+          "new_merchant": "Sakura Watches (Tokyo)",
+          "new_url": "https://www.sakurawatches.com/citizen-attesa-act-line-black-titanium%E2%84%A2-series-cb3045-61e",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
         }
       ]
     },
@@ -4759,6 +4768,15 @@
           "used_price": null,
           "used_merchant": "",
           "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.387064+00:00",
+          "new_price": 575.47,
+          "new_merchant": "Sakura Watches (Tokyo)",
+          "new_url": "https://www.sakurawatches.com/citizen-attesa-cb3015-53e",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
         }
       ]
     },
@@ -5581,6 +5599,15 @@
         },
         {
           "timestamp": "2027-01-01T21:04:56.875789+00:00",
+          "new_price": 945.31,
+          "new_merchant": "Sakura Watches (Tokyo)",
+          "new_url": "https://www.sakurawatches.com/citizen-attesa-act-line-cb3035-72e",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.386947+00:00",
           "new_price": 945.31,
           "new_merchant": "Sakura Watches (Tokyo)",
           "new_url": "https://www.sakurawatches.com/citizen-attesa-act-line-cb3035-72e",
@@ -6550,6 +6577,15 @@
           "used_price": null,
           "used_merchant": "",
           "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.386906+00:00",
+          "new_price": 522.48,
+          "new_merchant": "Sakura Watches (Tokyo)",
+          "new_url": "https://www.sakurawatches.com/citizen-attesa-act-line-cb3040-56h",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
         }
       ]
     },
@@ -7297,6 +7333,15 @@
           "used_price": null,
           "used_merchant": "",
           "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.386865+00:00",
+          "new_price": 415.0,
+          "new_merchant": "Watches111",
+          "new_url": "https://www.watches111.com/%E2%80%8Breloj-solar-radio-control-hombre-Seiko-Selection-SBTM347-JDM-39-8mm-cristal-de-zafiro-100m-WR-correa-de-acero-JDM-mercado-interior-japon%C3%A9s-p703203122",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
         }
       ]
     },
@@ -8002,6 +8047,15 @@
         },
         {
           "timestamp": "2027-01-01T21:04:56.875605+00:00",
+          "new_price": 208.72,
+          "new_merchant": "Thewatchgallery",
+          "new_url": "https://www.thewatchgallery.fr/products/vario-1945-a-11s-heron-white-solar-quartz-field-watch",
+          "used_price": null,
+          "used_merchant": "",
+          "used_url": ""
+        },
+        {
+          "timestamp": "2027-01-02T08:38:34.386809+00:00",
           "new_price": 208.72,
           "new_merchant": "Thewatchgallery",
           "new_url": "https://www.thewatchgallery.fr/products/vario-1945-a-11s-heron-white-solar-quartz-field-watch",
